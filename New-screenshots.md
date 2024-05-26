@@ -7,3 +7,5 @@
 ![Screenshot_20240525_090314](https://github.com/styluslabs/maps/assets/1332998/c798a867-9d7f-495a-ad48-4bc6bac73964)
 ![Screenshot_20240525_091020](https://github.com/styluslabs/maps/assets/1332998/2df92e7d-33cf-47e2-89f0-8eb6c2a64a52)
 ![Screenshot_20240525_110239](https://github.com/styluslabs/maps/assets/1332998/146881fa-bccc-47d6-9419-02f12b6b4676)
+
+![Screenshot_20240525_173349](https://github.com/styluslabs/maps/assets/1332998/1a6e79ef-f5c4-4ef2-995d-2986ec9aa68c)
